@@ -1,3 +1,3 @@
 # Biosecurity Control System
 
-This project aims to develop a biosecurity control system.
+This is the repository for the Biosecurity Control System project.
